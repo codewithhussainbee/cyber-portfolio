@@ -2,7 +2,7 @@
 
 Futuristic • Glassmorphism • Cyberpunk single-page developer portfolio.
 Built with TanStack Start (React 19 + Vite 7) and Tailwind CSS v4.
-
+live demo:https://cyber-portfolio-44yq.vercel.app/
 ## Run locally
 
 ```sh
